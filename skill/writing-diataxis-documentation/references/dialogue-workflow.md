@@ -170,6 +170,7 @@ Ask a focused content question before handoff only when an unresolved item block
 
 ## Question discipline
 
+- Use the host runtime's native question UI when helpful; otherwise use plain conversational text.
 - Ask exactly one clarifying or approval question per message.
 - Lead with the question that removes the most uncertainty.
 - Prefer two or three concrete choices when they make the answer easier; lead with the recommended choice and explain the trade-off.

@@ -1,11 +1,19 @@
 ---
 name: writing-diataxis-documentation
-description: Guide the user through a dialogue-first Diátaxis workflow so each document serves a clear reader need as a tutorial, how-to guide, reference, or explanation. Use whenever Codex creates, rewrites, restructures, or reviews technical or product documentation, including vague requests such as “write a doc on that thing,” README files, getting-started material, runbooks, troubleshooting guides, API/CLI reference, architecture and concept docs, ADRs, and documentation sites. Elicit missing audience, outcome, scope, evidence, and section-level input without asking for facts that can be discovered safely. Use alongside file-format or publishing skills; this skill governs the authoring dialogue, documentation intent, information architecture, and prose rather than rendering or platform mechanics.
+description: Guide the user through a dialogue-first Diátaxis workflow so each document serves a clear reader need as a tutorial, how-to guide, reference, or explanation. Use whenever creating, rewriting, restructuring, or reviewing technical or product documentation, including vague requests such as “write a doc on that thing,” README files, getting-started material, runbooks, troubleshooting guides, API/CLI reference, architecture and concept docs, ADRs, and documentation sites. Elicit missing audience, outcome, scope, evidence, and section-level input without asking for facts that can be discovered safely. Use alongside file-format or publishing skills; this agent-agnostic skill governs the authoring dialogue, documentation intent, information architecture, and prose rather than rendering or platform mechanics.
 ---
 
 # Write Diátaxis Documentation
 
 Shape documentation around what a reader needs at a particular moment. Keep factual verification, repository conventions, accessibility, and the user's requested format as independent requirements.
+
+## Stay agent-agnostic
+
+Express the workflow in terms of conversation, evidence, files, and outcomes rather than a particular agent, model, vendor, tool name, or interaction API. Use the host runtime's ordinary capabilities to inspect sources, ask one question, wait for the answer, edit the artifact, and verify it.
+
+Use a native structured question interface when one is available and appropriate; otherwise ask the same question in plain text. If the runtime cannot inspect a needed source, ask the user to provide it or preserve a labeled placeholder. Do not silently weaken the evidence requirement because a tool is unavailable.
+
+Treat adapter-specific metadata outside `SKILL.md` as optional integration. The authoring workflow and all references must remain portable.
 
 ## Start with an authoring dialogue
 
